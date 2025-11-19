@@ -1,0 +1,11 @@
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\bin\Debug\67.exe.config
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\bin\Debug\67.exe
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\bin\Debug\67.pdb
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\obj\Debug\67.csproj.AssemblyReference.cache
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\obj\Debug\_67.Form1.resources
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\obj\Debug\_67.Properties.Resources.resources
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\obj\Debug\67.csproj.GenerateResource.cache
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\obj\Debug\67.csproj.CoreCompileInputs.cache
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\obj\Debug\67.exe
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\obj\Debug\67.pdb
+C:\Users\elina\OneDrive\Desktop\stude\02.02\67\67\obj\Debug\67.exe.config
